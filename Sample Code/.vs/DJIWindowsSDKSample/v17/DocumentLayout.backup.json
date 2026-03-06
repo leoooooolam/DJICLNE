@@ -1,0 +1,230 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|c:\\users\\msimsi\\downloads\\windows-sdk-master (2)\\windows-sdk-master\\sample code\\djiwindowssdksample_x86\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|solutionrelative:djiwindowssdksample_x86\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\djiwindowssdksample_x86\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|solutionrelative:djiwindowssdksample_x86\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\djisamplesources\\useraccount\\useraccountpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|solutionrelative:djisamplesources\\useraccount\\useraccountpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\djisamplesources\\fpv\\fpvpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|solutionrelative:djisamplesources\\fpv\\fpvpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\djisamplesources\\fpv\\fpvpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|solutionrelative:djisamplesources\\fpv\\fpvpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\djisamplesources\\playback\\playback.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|solutionrelative:djisamplesources\\playback\\playback.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\djisamplesources\\waypointhandling\\simulatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|solutionrelative:djisamplesources\\waypointhandling\\simulatorpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\djisamplesources\\waypointhandling\\waypointmissionpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|solutionrelative:djisamplesources\\waypointhandling\\waypointmissionpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\djiwindowssdksample_x86\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|solutionrelative:djiwindowssdksample_x86\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\djisamplesources\\waypointhandling\\waypointmissionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|solutionrelative:djisamplesources\\waypointhandling\\waypointmissionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\djisamplesources\\waypointhandling\\simulatorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|solutionrelative:djisamplesources\\waypointhandling\\simulatorpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\djiwindowssdksample_x86\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|solutionrelative:djiwindowssdksample_x86\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\djiwindowssdksample_x86\\package.appxmanifest||{4D47164B-07B6-4A52-A855-728D6A2E2AA3}|Code",
+      "RelativeMoniker": "D:0:0:{927FC7E1-925F-41E4-9F5C-28F82F53578F}|DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj|solutionrelative:djiwindowssdksample_x86\\package.appxmanifest||{4D47164B-07B6-4A52-A855-728D6A2E2AA3}|Code"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIWindowsSDKSample_x86\\App.xaml.cs",
+              "RelativeDocumentMoniker": "DJIWindowsSDKSample_x86\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIWindowsSDKSample_x86\\App.xaml.cs",
+              "RelativeToolTip": "DJIWindowsSDKSample_x86\\App.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T23:51:32.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SimulatorPage.xaml",
+              "DocumentMoniker": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJISampleSources\\WaypointHandling\\SimulatorPage.xaml",
+              "RelativeDocumentMoniker": "DJISampleSources\\WaypointHandling\\SimulatorPage.xaml",
+              "ToolTip": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJISampleSources\\WaypointHandling\\SimulatorPage.xaml",
+              "RelativeToolTip": "DJISampleSources\\WaypointHandling\\SimulatorPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-07-12T14:03:23.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIWindowsSDKSample_x86\\App.xaml",
+              "RelativeDocumentMoniker": "DJIWindowsSDKSample_x86\\App.xaml",
+              "ToolTip": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIWindowsSDKSample_x86\\App.xaml",
+              "RelativeToolTip": "DJIWindowsSDKSample_x86\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-15T02:33:17.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WaypointMissionPage.xaml",
+              "DocumentMoniker": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJISampleSources\\WaypointHandling\\WaypointMissionPage.xaml",
+              "RelativeDocumentMoniker": "DJISampleSources\\WaypointHandling\\WaypointMissionPage.xaml",
+              "ToolTip": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJISampleSources\\WaypointHandling\\WaypointMissionPage.xaml",
+              "RelativeToolTip": "DJISampleSources\\WaypointHandling\\WaypointMissionPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-12T08:42:59.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Playback.xaml",
+              "DocumentMoniker": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJISampleSources\\Playback\\Playback.xaml",
+              "RelativeDocumentMoniker": "DJISampleSources\\Playback\\Playback.xaml",
+              "ToolTip": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJISampleSources\\Playback\\Playback.xaml",
+              "RelativeToolTip": "DJISampleSources\\Playback\\Playback.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-12T08:32:48.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Package.appxmanifest",
+              "DocumentMoniker": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIWindowsSDKSample_x86\\Package.appxmanifest",
+              "RelativeDocumentMoniker": "DJIWindowsSDKSample_x86\\Package.appxmanifest",
+              "ToolTip": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIWindowsSDKSample_x86\\Package.appxmanifest",
+              "RelativeToolTip": "DJIWindowsSDKSample_x86\\Package.appxmanifest",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001793|",
+              "WhenOpened": "2025-04-04T13:17:59.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FPVPage.xaml",
+              "DocumentMoniker": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJISampleSources\\FPV\\FPVPage.xaml",
+              "RelativeDocumentMoniker": "DJISampleSources\\FPV\\FPVPage.xaml",
+              "ToolTip": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJISampleSources\\FPV\\FPVPage.xaml",
+              "RelativeToolTip": "DJISampleSources\\FPV\\FPVPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-04T12:58:59.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FPVPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJISampleSources\\FPV\\FPVPage.xaml.cs",
+              "RelativeDocumentMoniker": "DJISampleSources\\FPV\\FPVPage.xaml.cs",
+              "ToolTip": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJISampleSources\\FPV\\FPVPage.xaml.cs",
+              "RelativeToolTip": "DJISampleSources\\FPV\\FPVPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJMBAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-24T17:09:07.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WaypointMissionPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJISampleSources\\WaypointHandling\\WaypointMissionPage.xaml.cs",
+              "RelativeDocumentMoniker": "DJISampleSources\\WaypointHandling\\WaypointMissionPage.xaml.cs",
+              "ToolTip": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJISampleSources\\WaypointHandling\\WaypointMissionPage.xaml.cs",
+              "RelativeToolTip": "DJISampleSources\\WaypointHandling\\WaypointMissionPage.xaml.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAswEMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-21T07:13:18.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIWindowsSDKSample_x86\\MainPage.xaml",
+              "RelativeDocumentMoniker": "DJIWindowsSDKSample_x86\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIWindowsSDKSample_x86\\MainPage.xaml",
+              "RelativeToolTip": "DJIWindowsSDKSample_x86\\MainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-02-18T05:29:00.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserAccountPage.xaml",
+              "DocumentMoniker": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJISampleSources\\UserAccount\\UserAccountPage.xaml",
+              "RelativeDocumentMoniker": "DJISampleSources\\UserAccount\\UserAccountPage.xaml",
+              "ToolTip": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJISampleSources\\UserAccount\\UserAccountPage.xaml",
+              "RelativeToolTip": "DJISampleSources\\UserAccount\\UserAccountPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-02-17T13:30:00.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SimulatorPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJISampleSources\\WaypointHandling\\SimulatorPage.xaml.cs",
+              "RelativeDocumentMoniker": "DJISampleSources\\WaypointHandling\\SimulatorPage.xaml.cs",
+              "ToolTip": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJISampleSources\\WaypointHandling\\SimulatorPage.xaml.cs",
+              "RelativeToolTip": "DJISampleSources\\WaypointHandling\\SimulatorPage.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAADwvyAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-17T13:03:46.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIWindowsSDKSample_x86\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "DJIWindowsSDKSample_x86\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIWindowsSDKSample_x86\\MainPage.xaml.cs",
+              "RelativeToolTip": "DJIWindowsSDKSample_x86\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-13T15:29:43.771Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

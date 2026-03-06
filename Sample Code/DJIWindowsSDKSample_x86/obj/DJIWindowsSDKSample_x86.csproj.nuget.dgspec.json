@@ -1,0 +1,121 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIVideoParser\\DJIVideoParser.vcxproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIVideoParser\\DJIVideoParser.vcxproj",
+        "projectName": "DJIVideoParser",
+        "projectPath": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIVideoParser\\DJIVideoParser.vcxproj",
+        "UsingMicrosoftNETSdk": false,
+        "frameworks": {
+          "native": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "native": {}
+      }
+    },
+    "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj",
+        "projectName": "DJIWindowsSDKSample",
+        "projectPath": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIWindowsSDKSample_x86\\DJIWindowsSDKSample_x86.csproj",
+        "packagesPath": "C:\\Users\\msimsi\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIWindowsSDKSample_x86\\obj\\",
+        "projectStyle": "PackageReference",
+        "skipContentFileWrite": true,
+        "UsingMicrosoftNETSdk": false,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
+          "C:\\Program Files (x86)\\Microsoft SDKs\\UWPNuGetPackages\\"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\msimsi\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "uap10.0.17134"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "uap10.0.17134": {
+            "projectReferences": {
+              "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIVideoParser\\DJIVideoParser.vcxproj": {
+                "projectPath": "C:\\Users\\msimsi\\Downloads\\Windows-SDK-master (2)\\Windows-SDK-master\\Sample Code\\DJIVideoParser\\DJIVideoParser.vcxproj"
+              }
+            }
+          }
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "uap10.0.17134": {
+          "dependencies": {
+            "Microsoft.ML.OnnxRuntime": {
+              "target": "Package",
+              "version": "[1.7.0, )"
+            },
+            "Microsoft.NETCore.UniversalWindowsPlatform": {
+              "target": "Package",
+              "version": "[6.0.4, )"
+            },
+            "Microsoft.UI.Xaml": {
+              "target": "Package",
+              "version": "[2.0.180916002-prerelease, )"
+            },
+            "OpenCvSharp4": {
+              "target": "Package",
+              "version": "[4.5.3.20211207, )"
+            },
+            "OpenCvSharp4.runtime.win": {
+              "target": "Package",
+              "version": "[4.5.3.20211207, )"
+            }
+          },
+          "imports": [
+            "net461"
+          ],
+          "assetTargetFallback": true,
+          "warn": true
+        }
+      },
+      "runtimes": {
+        "win10-arm": {
+          "#import": []
+        },
+        "win10-arm-aot": {
+          "#import": []
+        },
+        "win10-arm64-aot": {
+          "#import": []
+        },
+        "win10-x64": {
+          "#import": []
+        },
+        "win10-x64-aot": {
+          "#import": []
+        },
+        "win10-x86": {
+          "#import": []
+        },
+        "win10-x86-aot": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

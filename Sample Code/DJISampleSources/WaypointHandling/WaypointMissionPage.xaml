@@ -1,0 +1,90 @@
+﻿    <Page
+        x:Class="DJIWindowsSDKSample.WaypointHandling.WaypointMissionPage"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="using:DJIWindowsSDKSample.WaypointHandling"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:maps="using:Windows.UI.Xaml.Controls.Maps"
+        mc:Ignorable="d">
+
+        <Grid Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <StackPanel>
+                <TextBlock FontSize="36" Style="{StaticResource TitleTextBlockStyle}">航点任务</TextBlock>
+                <TextBlock Style="{StaticResource BodyTextBlockStyle}">这是一个DJI模拟器在巡逻任务前可以提前测试。</TextBlock>
+            </StackPanel>
+            <Grid Grid.Row="1">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"></ColumnDefinition>
+                    <ColumnDefinition Width="*"></ColumnDefinition>
+                </Grid.ColumnDefinitions>
+                <Grid Width="335" Margin="0,10,0,0">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"></RowDefinition>
+                        <RowDefinition Height="*"></RowDefinition>
+                    </Grid.RowDefinitions>
+
+                    <StackPanel Margin="0,0,0,10">
+                        <TextBlock FontSize="30" Style="{StaticResource TitleTextBlockStyle}">飞行器状态：</TextBlock>
+                        <StackPanel Margin="0,6,0,0" Orientation="Horizontal">
+                            <TextBlock Style="{StaticResource BodyTextBlockStyle}">模拟器状态：</TextBlock>
+                            <TextBlock Margin="6,0,0,0" Style="{StaticResource BodyTextBlockStyle}" Text="{Binding SimulatorState}"></TextBlock>
+                        </StackPanel>
+                        <StackPanel Margin="0,6,0,0" Orientation="Horizontal">
+                            <TextBlock Style="{StaticResource BodyTextBlockStyle}">航点状态：</TextBlock>
+                            <TextBlock Margin="6,0,0,0" Style="{StaticResource BodyTextBlockStyle}" Text="{Binding WaypointMissionState}"></TextBlock>
+                        </StackPanel>
+                        <StackPanel Margin="0,6,0,0" Orientation="Horizontal">
+                            <TextBlock Style="{StaticResource BodyTextBlockStyle}">高度：</TextBlock>
+                            <TextBlock Margin="6,0,0,0" Style="{StaticResource BodyTextBlockStyle}" Text="{Binding AircraftAltitude}">0</TextBlock>
+                        </StackPanel>
+                    </StackPanel>
+
+                    <ScrollViewer Grid.Row="1">
+                        <StackPanel>
+                            <TextBlock Margin="0,10,0,0" FontSize="30" Style="{StaticResource TitleTextBlockStyle}">启用地面站模式</TextBlock>
+                            <TextBlock Style="{StaticResource BodyTextBlockStyle}">请确保地面站模式已启用。</TextBlock>
+                            <Button Margin="0,6,0,0" Command="{Binding SetGroundStationModeEnabled}" IsEnabled="{Binding IsSimulatorStart}">启用地面站模式</Button>
+
+                            <TextBlock Margin="0,10,0,0" FontSize="30" Style="{StaticResource TitleTextBlockStyle}">初始化预制任务</TextBlock>
+                            <TextBlock Style="{StaticResource BodyTextBlockStyle}">初始化包含4个航点的预制航点任务。</TextBlock>
+                            <Button Margin="0,6,0,0" Command="{Binding InitWaypointMission}" IsEnabled="{Binding IsSimulatorStart}">初始化任务</Button>
+
+                            <TextBlock Margin="0,10,0,0" FontSize="30" Style="{StaticResource TitleTextBlockStyle}">添加"停留"动作到航点</TextBlock>
+                            <TextBlock Style="{StaticResource BodyTextBlockStyle}">可以为航点添加一些动作，如停留。按下按钮为航点添加"停留"动作。</TextBlock>
+                            <Button Margin="0,6,0,0" Command="{Binding AddAction}" IsEnabled="{Binding IsSimulatorStart}">添加动作</Button>
+
+                            <TextBlock Margin="0,10,0,0" FontSize="30" Style="{StaticResource TitleTextBlockStyle}">SDK加载任务</TextBlock>
+                            <TextBlock Style="{StaticResource BodyTextBlockStyle}">DJI Windows SDK会存储任务的缓存副本。在我们将任务上传到飞行器之前，需要让DJI Windows SDK加载任务。</TextBlock>
+                            <Button Margin="0,6,0,0" Command="{Binding LoadMission}" IsEnabled="{Binding IsSimulatorStart}">SDK加载任务</Button>
+
+                            <TextBlock Margin="0,10,0,0" FontSize="30" Style="{StaticResource TitleTextBlockStyle}">上传任务到飞行器</TextBlock>
+                            <TextBlock Style="{StaticResource BodyTextBlockStyle}">将任务上传到飞行器，这样飞行器就能按照您的计划飞行。</TextBlock>
+                            <Button Margin="0,6,0,0" Command="{Binding UploadMission}" IsEnabled="{Binding IsSimulatorStart}">上传到飞行器</Button>
+
+                            <TextBlock Margin="0,10,0,0" FontSize="30" Style="{StaticResource TitleTextBlockStyle}">开始任务</TextBlock>
+                            <TextBlock Style="{StaticResource BodyTextBlockStyle}">开始您的航点任务，并在地图上观察结果。</TextBlock>
+                            <Button Margin="0,6,0,0" Command="{Binding StartMission}" IsEnabled="{Binding IsSimulatorStart}">开始任务</Button>
+
+                            <TextBlock Margin="0,10,0,0" FontSize="30" Style="{StaticResource TitleTextBlockStyle}"></TextBlock>
+                            <TextBlock Style="{StaticResource BodyTextBlockStyle}"></TextBlock>
+
+                        </StackPanel>
+                    </ScrollViewer>
+
+                </Grid>
+                <maps:MapControl 
+                    ZoomInteractionMode="GestureAndControl"
+                    TiltInteractionMode="GestureAndControl"
+                    x:Name="WaypointMap"
+                    ZoomLevel="18"
+                    Grid.Column="1"
+                    Margin="8,0,0,0">
+                </maps:MapControl>
+            </Grid>
+        </Grid>
+    </Page>

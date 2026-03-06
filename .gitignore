@@ -1,0 +1,11 @@
+DJIWindowsSDKSample_x86/bin/
+DJIWindowsSDKSample_x86/obj/
+DJIWindowsSDKSample_x64/bin/
+DJIWindowsSDKSample_x64/obj/
+x64/Debug
+Debug
+**/.vs/**/Browse.VC.db
+**/.vs/**/ipch/4919d96b1faeaba3.ipch
+*.onnx
+DJIWindowsSDKSample_x86/Assets/best.onnx
+DJIWindowsSDKSample_x86/Assets/*.onnx
